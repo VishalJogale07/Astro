@@ -1,0 +1,14 @@
+<?php
+
+use Illuminate\Support\Facades\Schedule;
+use Illuminate\Foundation\Inspiring;
+use Illuminate\Support\Facades\Artisan;
+
+Artisan::command('inspire', function () {
+    $this->comment(Inspiring::quote());
+})->purpose('Display an inspiring quote');
+
+
+
+// Runs the generation every day at midnight
+Schedule::command('app:fill-horoscopes')->dailyAt('00:05');
